@@ -1,7 +1,9 @@
 # Orrery Xtra Pack
 
-Free expansion pack for the Orrery drum machine plug-in: 23 patches and 64 modular sounds.
+Free expansion pack for registered users of the Orrery drum machine plug-in: 24 patches and 64 sounds.
 
 Download: https://github.com/RengerKoning/Xtra-Pack/raw/main/Orrery-Xtra-Pack.zip
 
-Installation steps are in the README inside the zip. More from Renger: https://renger.shop
+Install it in Orrery 2.32 or later: Kit page > … > Install pack…, then choose the zip. The pack opens with your Orrery key.
+
+More from Renger: https://renger.shop
